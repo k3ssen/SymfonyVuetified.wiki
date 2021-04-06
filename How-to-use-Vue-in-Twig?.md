@@ -10,7 +10,7 @@ Here's a (somewhat opiniated) overview of different approaches:
 
 Like always the best approach depends on your needs and one appraoch doesn't necessarily exclude the other. If you want a single page app and/or needed to create API's anyway, then you'll probably want the second approach. Actually, in that case you might want to create a separate front-end application.
 
-The first approach is what I've seen in many guides. It is fine for a small example, but it feels like these guides are encouraging to stick with an approach that was once introduced by jQuery. Also, when passing down json, you might run into trouble: `data-info="{"price": 50}"` won't work and `data-info='{"message": "granny's spoiling"}'` won't work either. And what about computer properties? You can create these in a vue-component, but you won't be able to directly use them inside Twig.
+The first approach is what I've seen in many guides. It is fine for a small example, but it feels like these guides are encouraging to stick with an approach that was once introduced by jQuery. Also, when passing down json, you might run into trouble: `data-info="{"price": 50}"` won't work and `data-info='{"message": "granny's spoiling"}'` won't work either. And what about computed properties? You can create these in a vue-component, but you won't be able to directly use them inside Twig.
 
 The third and fourth approaches are more suited to those who want to keep utizing Twig, want to use more Vue than a single component, and don't want to create vue-components for tiny bits of logic, such as a computed property.
 
