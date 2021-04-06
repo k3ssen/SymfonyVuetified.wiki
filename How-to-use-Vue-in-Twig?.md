@@ -1,6 +1,3 @@
-SymfonyVuetified is a [Symfony](https://symfony.com/) bundle combined with some javascript assets to make it easy to use [Vue](https://vuejs.org/) in Twig. On top of Vuejs the [Vuetify](https://vuetifyjs.com/) library is used.
-
-## Background information / Motivation
 To start using Vue in Twig should be easy enough by following [Symfony's guide "Enabling Vue.js"](https://symfony.com/doc/5.3/frontend/encore/vuejs.html), but after this you're pretty much on your own. There's ton of information about Vue and there's ton of information about Symfony, but guides for combining them are few, repeating eachother and often use cumbersome approaches.
 
 Here's a (somehwat opiniated) overview of different approaches:
@@ -78,18 +75,3 @@ new Vue(Object.merge({
     delimiters: ['@{', '}'],
 }, vue))
 ```
-
-This becomes increasingly useful when you have more generic stuf to deal with. SymfonyVuetified also makes use of this by merging data into the object right before it is passed to app.js. This enables things like `{{ vue_data('product', product) }}` to work.
-
-## Why Vuetify?
-
-So all the above explanation applies to Vue and Twig in general, but has nothing to do with Vuetify. You might wonder why Vuetify is integrated into this bundle. There are roughly two reason:
-
-1. If you only need to integrate Vue into Twig, you can simply build this into your own project without any bundle. Out of this project you'd only need the following:
-    1. A Service for storing files: [VueDataStorage](https://github.com/k3ssen/SymfonyVuetified/blob/master/Vue/VueDataStorage.php)
-    2. A TwigExtension for using this service in twig: [VueExtension](https://github.com/k3ssen/SymfonyVuetified/blob/master/Vue/VueExtension.php)
-    3. A [twig base file](https://github.com/k3ssen/SymfonyVuetified/blob/master/Resources/views/layout/base-full-page.html.twig)
-    4. Some logic to create a Vue instance of your vue-object: see [vue-object-init.ts](https://github.com/k3ssen/SymfonyVuetified/blob/master/Resources/assets/vue-object-init.ts) and [index.js](https://github.com/k3ssen/SymfonyVuetified/blob/master/Resources/assets/index.js)
-2. Vuetify is a very complete library that is great to use, but there challenges to setup Vuetify and especially forms are hard to combine with Symfony. This bundle is meant to make that job easier for you.
-
-In the end Vuetify was a personal choice for creating this bundle. The same needs might exist for libraries like [BootstrapVue](https://bootstrap-vue.org/), but supporting all libraries is impossible and a more generic bundle would probably be too incomplete to be useful.  
