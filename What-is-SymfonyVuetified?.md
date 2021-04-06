@@ -1,5 +1,3 @@
-# What is SymfonyVuetified?
-
 SymfonyVuetified is a [Symfony](https://symfony.com/) bundle combined with some javascript assets to make it easy to use [Vue](https://vuejs.org/) in Twig. On top of Vuejs the [Vuetify](https://vuetifyjs.com/) library is used.
 
 ## Background information / Motivation
