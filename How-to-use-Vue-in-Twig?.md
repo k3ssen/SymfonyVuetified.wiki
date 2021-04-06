@@ -1,6 +1,6 @@
 To start using Vue in Twig should be easy enough by following [Symfony's guide "Enabling Vue.js"](https://symfony.com/doc/5.3/frontend/encore/vuejs.html), but after this you're pretty much on your own. There's ton of information about Vue and there's ton of information about Symfony, but guides for combining them are few, repeating eachother and often use cumbersome approaches.
 
-Here's a (somehwat opiniated) overview of different approaches:
+Here's a (somewhat opiniated) overview of different approaches:
 | Approach | Pros | Cons |
 |-|-|-|
 | 1) Using `data-` attribues | - It is easy to understand <br> - It is easy to setup | - Extra code in html and vue <br> - Extra effort in finding where data is coming from |
