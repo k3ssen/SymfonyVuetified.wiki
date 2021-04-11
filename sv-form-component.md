@@ -42,7 +42,7 @@ If you have a form with fields 'name', 'price' and 'description' you could use t
 Lets you override a specific subform, which can be useful if you don't need to change the order of the form, but simply want to modify a single field:
 
 ```
-<sv-form :form="{{ form | vue }}" v-slot="{ children, name, price }">
+<sv-form :form="{{ form | vue }}">
     <template v-slot:subform_name="{ subform }">
         <p>Some text before the name field.</p>
         <sv-form-widget :form="subform ">
