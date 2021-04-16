@@ -1,17 +1,16 @@
-Rendering a form can be done with only 2 lines of code:
+Rendering a form can be done with a single line of code:
 ```
-{{ vue_data('form', form) }}
-<sv-form :form="form"></sv-form>
+<sv-form :form="{{ form | vue('form') }}"></sv-form>
 ```
-The require types for fields are determined automatically for using the appropriate vuetify components.
+The input-types are determined automatically for using the appropriate vuetify components.
 
 If you want you can also use your own vue-components. This requires a couple of things:
-1. Your vue-component is globally available.
+1. Your vue-component must be globally available.
 2. In your serverside form-builder you provide the name of your vue-component in the `block_prefix`.
 
 And that's basically it! Of course your vue-component should implement a few things for handling the data, but that can be done fairly easy by using the `FormWidgetMixin`. 
 
-A simple text-field that uses a plain html-input instead of vuetify could be implemented like this:
+A text-field that uses a plain html-input instead of vuetify could be implemented like this:
 ```vue
 <template>
     <input type="text" v-model="form.vars.data" v-bind="Object.assign(attributes, $attrs)" />
