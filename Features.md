@@ -1,7 +1,7 @@
 # Twig functions
 
 ## `vue_add([key: string], [value])`
-This twig-function lets you add serverside data into the the vue-data. Any data you put in it will be json-serialized, this in case of objects it is required that they are JsonSerializable.
+This twig-function lets you add serverside data into the the vue-data. Any data you put in it will be json-serialized. Note that this requires that objects must be JsonSerializable if you want to make them available to vue.
 
 Example:
 ```twig
