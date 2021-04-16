@@ -82,6 +82,6 @@ Message for when an error occurs inside this collection after submitting the for
 * no-items-text { text: string } - overwrites the text when there are no items.
 
 # Other components
-Please check the files in https://github.com/k3ssen/SymfonyVuetified/tree/master/Resources/assets/components/Form for an overview of components. 
+Check the files in https://github.com/k3ssen/SymfonyVuetified/tree/master/Resources/assets/components/Form for an overview of components. 
 
-Basically most components provides a bridge to the desired vuetify component. For example, the `sv-textarea` passes data, properties and slots into the `v-textarea`.
+Basically most components provide a bridge to the desired vuetify component. For example, the `sv-textarea` passes data, properties and slots into the `v-textarea`.
